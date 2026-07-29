@@ -10,7 +10,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 ## 📋 Governance, Risk, and Compliance Projects
 
-- **[Security Assessment For FICBANK (Tor Browser Usage)](https://github.com/SamElmore47/Security-Assessment-Project)**
+- **[Security Assessment For FICBANK](https://github.com/SamElmore47/Security-Assessment-Project)**
 
 <hr/>
 
