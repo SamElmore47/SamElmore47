@@ -8,17 +8,9 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 - **[Vulnerability Management Program Implementation](https://github.com/SamElmore47/Vulnerability-Management-Program)**
 
 
-## 📋 Governance, Risk, and Compliance Projects
-
-- **[Security Assessment Consulting](https://github.com/SamElmore47/Security-Assessment-Project)**
-
-<hr/>
 
 
 
-[twitter]: https://twitter.com/___________
-[youtube]: https://www.youtube.com/c/___________
-[instagram]: https://www.instagram.com/___________
 [linkedin]: https://linkedin.com/in/___________
 
 <!--
